@@ -12,5 +12,5 @@ ___
 Written in English  
 [Sphero Docs](http://sdk.sphero.com/)  
 [Official GitHub](https://github.com/orbotix)  
-[sphero.js](https://github.com/orbotix/sphero.js)
+[sphero.js](https://github.com/orbotix/sphero.js)  
 [Official Movie](https://youtu.be/1S5lUDvlu3A)

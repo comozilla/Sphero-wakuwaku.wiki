@@ -9,4 +9,4 @@
 - スマホをコントローラーとして卓球やホッケー  
 - ARのdemoがyoutube上にあります。[Sphero Augmented Reality: Sharky the Beaver](https://youtu.be/UPn3jVGQw68)  
 - Spheroを入力デバイスとして使うアプリ
-- [Sphero チャリオット](http://www.sphero.jp/accessories/sphero-chariot/)というのを使うと、Spheroを車っぽくできるそうです。これを3Dプリンタみたいなので自分たちで作って、Spheroを車みたいにするとか。
+- [Sphero チャリオット](http://www.sphero.jp/accessories/sphero-chariot/)というのを使うと、Spheroを車っぽくできるそうです。これを3Dプリンタみたいなので自分たちで作って、チャリオットの上にArduinoとかGPSとかも乗せられるし・・

@@ -6,4 +6,6 @@
     - Bluetooth のプロファイルの問題で不可 ?
 - 投げたら戻ってくる
 - ピタゴラスイッチ
-- スマホをコントローラーとして卓球やホッケー
+- スマホをコントローラーとして卓球やホッケー  
+- ARのdemoがyoutube上にあります。[Sphero Augmented Reality: Sharky the Beaver](https://youtu.be/UPn3jVGQw68)  
+- Spheroを入力デバイスとして使うアプリ

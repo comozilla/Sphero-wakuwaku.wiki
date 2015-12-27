@@ -5,6 +5,7 @@
 
 - ブラウザから制御する
     - Node.jsとWebSocketを使ったものを[作った](https://github.com/shundroid/Sphero-Server/)ので、それをもとに弄る。
+        - 使い方は[こちら](https://shundroid.github.io/sphero-server)。
         - ブラウザ用アドオンのほうがいいのか（タイムラグとか）
     - 例えば Flame から制御することもできるようになるので、スマホを振って卓球やホッケーができるはず
 - リアルブロック崩し

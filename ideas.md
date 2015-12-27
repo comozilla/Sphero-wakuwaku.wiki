@@ -6,7 +6,7 @@
 - ブラウザから制御する
     - Node.jsとWebSocketを使ったものを[作った](https://github.com/shundroid/Sphero-Server/)ので、それをもとに弄る。
         - ブラウザ用アドオンのほうがいいのか（タイムラグとか）
-    - Flame から制御することもできるようになる
+    - 例えば Flame から制御することもできるようになるので、スマホを振って卓球やホッケーができるはず
 - リアルブロック崩し
     - OpenCV 
 - コースを固定して自動操縦大会
@@ -20,7 +20,6 @@ ___
 
 - 投げたら戻ってくる
 - ピタゴラスイッチ
-- スマホをコントローラーとして卓球やホッケー  
 - ARのdemoがyoutube上にあります。[Sphero Augmented Reality: Sharky the Beaver](https://youtu.be/UPn3jVGQw68)  
 - Spheroを入力デバイスとして使うアプリ
 - [Sphero チャリオット](http://www.sphero.jp/accessories/sphero-chariot/)というのを使うと、Spheroを車っぽくできるそうです。これを3Dプリンタみたいなので自分たちで作って、チャリオットの上にArduinoとかGPSとかも乗せられるし・・

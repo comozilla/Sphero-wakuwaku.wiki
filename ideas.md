@@ -15,6 +15,8 @@
     - 衝突時に軸のキャリブレーションが必要になりそう
     - タイムだけでなく、ぶつかった回数をカウントさせて競う  
     - [ぶつかると直角に回るだけのサンプル](https://github.com/yammmt/Sphero-Auto-Pilot)
+    - [迷路脱出を目指すプログラム](https://github.com/comozilla/Sphero-Maze-Wakuwaku)
+        - [ワークショップ実施 (2016/3)](http://co.mozillafactory.org/post/141841558850/%E3%83%9C%E3%83%BC%E3%83%AB%E5%9E%8B%E3%83%A9%E3%82%B8%E3%82%B3%E3%83%B3-sphero-%E3%81%AE%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E3%82%92%E5%87%BA%E5%B1%95%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F)
 - チャリオットの自作 : 3Dデータは[こちら](http://1drv.ms/1TL1Sqy) :star: 
 ___
 

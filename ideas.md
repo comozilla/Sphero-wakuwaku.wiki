@@ -53,7 +53,13 @@ ___
 - Spherotoon やりたいな（5 vs 5)
   - 成果物とかってどうするんだろう？
     - ステージを作る？
-- AR
-  - https://www.youtube.com/watch?v=UPn3jVGQw68
-  - 3DCGとSpheroの融合
-  - iPadもCanvasにあるらしい
+#### AR
+- https://www.youtube.com/watch?v=UPn3jVGQw68
+- 3DCGとSpheroの融合
+- iPadもCanvasにあるらしい
+
+#### ARを使ったアイデア
+- ボーリング（Spheroを転がして・・）
+  - 面白そう（やりたい）
+  - 改造する余地: 数値をいじる
+  - 成果物のバリエーション：ARだからいろいろ背景とか変えたりできる

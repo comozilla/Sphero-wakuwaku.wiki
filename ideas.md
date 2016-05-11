@@ -53,3 +53,7 @@ ___
 - Spherotoon やりたいな（5 vs 5)
   - 成果物とかってどうするんだろう？
     - ステージを作る？
+- AR
+  - https://www.youtube.com/watch?v=UPn3jVGQw68
+  - 3DCGとSpheroの融合
+  - iPadもCanvasにあるらしい

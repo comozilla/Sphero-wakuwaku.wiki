@@ -54,6 +54,10 @@ ___
 - Spherotoon やりたいな（5 vs 5)
   - 成果物とかってどうするんだろう？
     - ステージを作る？
+- Spheroでスマブラ
+  - ネーミング募集中
+  - Sphero自体にHP、吹っ飛び率をもって、それがぶつかるごとに増えていき、ふっとばされる
+  - 爽快系
 
 #### AR
 - https://www.youtube.com/watch?v=UPn3jVGQw68

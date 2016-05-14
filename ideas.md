@@ -7,9 +7,6 @@
     - Node.jsとWebSocketを使ったものを[作った](https://github.com/shundroid/Sphero-Server/)ので、それをもとに弄る。
         - 使い方は[こちら](https://shundroid.github.io/sphero-server)。
         - ブラウザ用アドオンのほうがいいのか（タイムラグとか）
-    - DeviceConnect-JS  
-      Sphero Profileというのがある  
-      https://github.com/DeviceConnect/DeviceConnect-JS/wiki/Sphero-Profile
     - 例えば Flame から制御することもできるようになるので、スマホを振って卓球やホッケーができるはず
 - リアルブロック崩し
     - OpenCV 
@@ -62,6 +59,12 @@ ___
   - Sphero自体にHP、吹っ飛び率をもって、それがぶつかるごとに増えていき、ふっとばされる
   - 爽快系
   - 吹っ飛び率に応じて色を変える
+  - 誰と誰がぶつかったかの判定ができないのが難しい
+  - 敵の動きをプログラミングする
+ - 鬼ごっこ
+  - それぞれのSpheroがHPを持ち、ぶつかるたびに減っていく
+  - 鬼役のSpheroはひたすらぶつける
+  - 鬼役以外はHPが減らないようひたすら逃げる（鬼じゃないSpheroとぶつかってもHPが減る）
 
 #### AR
 - https://www.youtube.com/watch?v=UPn3jVGQw68
@@ -74,4 +77,5 @@ ___
   - 改造する余地: 数値をいじる
   - 成果物のバリエーション：ARだからいろいろ背景とか変えたりできる
 
-### 
+### 問題
+ - 結局触ってみないと実現可能性を調べるのが難しい
